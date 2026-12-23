@@ -23,6 +23,12 @@ Final-year B.Tech Computer Science student at Lovely Professional University, sp
 | Backend | FastAPI, Django |
 | Data | PostgreSQL, MySQL |
 
+#### GitHub stats
+
+<p align="center">
+  <img src="./profile/top-langs.svg" alt="Most used languages" height="180">
+</p>
+
 #### Flight log
 
 - `MSN-01` **[ChurnGuard](https://github.com/sandeepkumar9760/ChurnGuard-End-to-End-Customer-Retention-Intelligence-Platform)** · [Live app](https://churnguard-indol.vercel.app) · [API docs](https://churnguard-api-mqod.onrender.com/docs)  
