@@ -30,6 +30,13 @@ Final-year B.Tech Computer Science student at Lovely Professional University, sp
   <img src="./profile/top-langs.svg" alt="Most used languages" height="180">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
+    <img src="./profile/streak-light.svg" alt="GitHub contribution streak" width="600">
+  </picture>
+</p>
+
 #### Flight log
 
 - `MSN-01` **[ChurnGuard](https://github.com/sandeepkumar9760/ChurnGuard-End-to-End-Customer-Retention-Intelligence-Platform)** · [Live app](https://churnguard-indol.vercel.app) · [API docs](https://churnguard-api-mqod.onrender.com/docs)  
