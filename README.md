@@ -26,6 +26,7 @@ Final-year B.Tech Computer Science student at Lovely Professional University, sp
 #### GitHub stats
 
 <p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="180">
   <img src="./profile/top-langs.svg" alt="Most used languages" height="180">
 </p>
 
