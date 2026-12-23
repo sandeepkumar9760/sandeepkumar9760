@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>Sandeep Kumar</b> · AI/ML Engineer | Python, C++, SQL | Building intelligent solutions with data</p>
-<p align="center"><a href="mailto:sandeepkumar270724@gmail.com"><img src="./assets/links/email.svg" alt="sandeeproofingsarvice@gmail.com" height="28"></a> <a href="https://x.com/KumarSande73051"><img src="./assets/links/x.svg" alt="X" height="28"></a> <a href="https://www.linkedin.com/in/sandeep-kumar-ds/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<p align="center"><a href="mailto:sandeepkumar270724@gmail.com"><img src="./assets/links/email.svg" alt="sandeepkumar270724@gmail.com" height="28"></a> <a href="https://x.com/KumarSande73051"><img src="./assets/links/x.svg" alt="X" height="28"></a> <a href="https://www.linkedin.com/in/sandeep-kumar-ds/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
 #### About
 

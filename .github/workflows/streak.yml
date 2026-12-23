@@ -1,0 +1,41 @@
+name: Update streak card
+
+on:
+  push:
+    paths: [".github/workflows/streak.yml"]
+  schedule:
+    - cron: "37 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=0C0B0A&border=3D3832&stroke=3D3832&ring=FFB257&fire=FFB257&currStreakNum=FFF4E2&sideNums=FFF4E2&currStreakLabel=FFB257&sideLabels=A29B8E&dates=A29B8E&disable_animations=true
+          path: profile/streak-dark.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=F4F1EA&border=D6D9DF&stroke=D6D9DF&ring=8A5527&fire=8A5527&currStreakNum=14161C&sideNums=14161C&currStreakLabel=8A5527&sideLabels=5A6070&dates=5A6070&disable_animations=true
+          path: profile/streak-light.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/streak-*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update streak card"
+          git pull --rebase
+          git push
